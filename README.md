@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tejaswi-b-teggihalli-a57797382/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:230368761+tejaswibteggihalli@users.noreply.github.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://leetcode.com/u/2HiY8Lczl5"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"></a>
   <a href="https://www.chess.com/member/teju17"><img alt="Chess.com" src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white"></a>
   <a href="https://scratch.mit.edu/users/teju17/"><img alt="Scratch" src="https://img.shields.io/badge/Scratch-F9A83A?style=for-the-badge&logo=scratch&logoColor=white"></a>
