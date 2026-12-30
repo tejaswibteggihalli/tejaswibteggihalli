@@ -17,8 +17,7 @@
 
 ## About
 
-I'm a third-semester (second-year) Computer Science Engineering student at R V College of Engineering, Bengaluru, with a foundation in systems programming, computer architecture, and applied machine learning. I built a chess engine from scratch and enjoy understanding how things work from the ground up, from logic gates to CPUs to neural networks. I'm experienced in literature surveys, research methodology, and Git-based workflows, and I'm especially interested in interdisciplinary work where computer science meets biology.
-
+I'm a third-semester (second-year) Computer Science Engineering student at R V College of Engineering, Bengaluru, with a foundation in systems programming, computer architecture, and applied machine learning. I built a chess engine from scratch and enjoy understanding how things work from the ground up, from logic gates to CPUs to neural networks. I'm experienced in literature surveys, research methodology, and Git-based workflows.
 ---
 
 ## Selected projects
